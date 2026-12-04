@@ -11,3 +11,9 @@ function Book(title, author, pages, read, bookID){
 	this.read = (read === true)
 	this.bookID = bookID
 }
+
+function addBook(title, author, pages, read){
+	const bookID = crypto.randomUUID()
+	const newBook = new Book(title, author, pages, read, bookID)
+	myLibrary.push(newBook)
+}
