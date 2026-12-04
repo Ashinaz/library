@@ -17,3 +17,7 @@ function addBook(title, author, pages, read){
 	const newBook = new Book(title, author, pages, read, bookID)
 	myLibrary.push(newBook)
 }
+
+addBook("Harry Potter and the Philosopher's Stone", "J.K. Rowling", 223, true)
+addBook("Harry Potter and the Chamber of Secrets", "J.K. Rowling", 251, true)
+addBook("Harry Potter and the Prisoner of Azkaban", "J.K. Rowling", 317, false)
