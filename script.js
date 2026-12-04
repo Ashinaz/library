@@ -29,6 +29,8 @@ addBook("Harry Potter and the Prisoner of Azkaban", "J.K. Rowling", 317, false)
 function load(){
 	tableBody.textContent = ""
 	for (let book of myLibrary) {
+		const removeBtn = document.createElement("button")
+		const changeStatusBtn = document.createElement("button")
 		const trBookInfo = document.createElement("tr")
 		const thTitle = document.createElement("th")
 		const tdAuthor = document.createElement("td")
