@@ -70,6 +70,17 @@ function load(){
 			book.changeStatus()
 		})
 
+		removeBtn.addEventListener("click", (e) => {
+			for (let book of myLibrary){
+				if(e.target.value === book.bookID){
+					const index = myLibrary.indexOf(book)
+					myLibrary.splice(index, 1)
+					console.log(index)
+				}
+			}
+			load()
+		})
+
 	}
 }
 
