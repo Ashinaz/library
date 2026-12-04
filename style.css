@@ -99,3 +99,10 @@ dialog > form > div > label{
 	font-weight: 600;
 	margin: 10px 0 10px 0;
 }
+
+dialog > form > div > input[type="text"], input[type="number"]{
+	outline: none;
+	border-radius: 7px;
+	border: 2px solid gray;
+	padding: 3px 0px 3px 6px;
+}
