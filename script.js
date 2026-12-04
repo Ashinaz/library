@@ -56,3 +56,14 @@ load()
 newBook.addEventListener("click", () => {
 	dialog.showModal()
 })
+
+submit.addEventListener("click", (e) => {
+	dialog.close()
+	e.preventDefault()
+	let title = document.querySelector("dialog > form > div > input[name='title']")
+	let author = document.querySelector("dialog > form > div > input[name='author']")
+	let pages = document.querySelector("dialog > form > div > input[name='pages']")
+	const read = document.querySelector("dialog > form > fieldset > div > input[name='read']:checked")
+	addBook(title.value, author.value, pages.value, read.value)
+	load()
+})
