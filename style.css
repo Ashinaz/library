@@ -94,3 +94,8 @@ dialog > form > div{
 	display: flex;
 	flex-direction: column;
 }
+
+dialog > form > div > label{
+	font-weight: 600;
+	margin: 10px 0 10px 0;
+}
