@@ -48,3 +48,15 @@ h1, h2, h3, h4, h5, h6 {
 	--red: #FF2C2C;
 	--normal-color: #403f83;
 }
+
+table{
+	border-collapse: collapse;
+	border: 2px solid black;
+	margin: 50px 50px 0 50px;
+}
+
+th, td{
+	padding: 5px;
+	border: 1px solid black;
+	text-align: center;
+}
