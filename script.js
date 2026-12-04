@@ -38,6 +38,9 @@ function load(){
 		const tdRead = document.createElement("td")
 		const tdActions = document.createElement("td")
 
+		removeBtn.textContent = "Remove"
+		changeStatusBtn.textContent = "Change Status"
+		removeBtn.value = book.bookID
 		thTitle.textContent = book.title
 		tdAuthor.textContent = book.author
 		tdPages.textContent = book.pages
