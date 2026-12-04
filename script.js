@@ -47,3 +47,5 @@ function load(){
 		tableBody.appendChild(trBookInfo)
 	}
 }
+
+load()
