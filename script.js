@@ -1,4 +1,5 @@
 const myLibrary = []
+const tableBody = document.querySelector("tbody")
 
 function Book(title, author, pages, read, bookID){
 	if (!new.target){
@@ -21,3 +22,28 @@ function addBook(title, author, pages, read){
 addBook("Harry Potter and the Philosopher's Stone", "J.K. Rowling", 223, true)
 addBook("Harry Potter and the Chamber of Secrets", "J.K. Rowling", 251, true)
 addBook("Harry Potter and the Prisoner of Azkaban", "J.K. Rowling", 317, false)
+
+function load(){
+	tableBody.textContent = ""
+	for (let book of myLibrary) {
+		const trBookInfo = document.createElement("tr")
+		const thTitle = document.createElement("th")
+		const tdAuthor = document.createElement("td")
+		const tdPages = document.createElement("td")
+		const tdRead = document.createElement("td")
+		const tdActions = document.createElement("td")
+
+		thTitle.textContent = book.title
+		tdAuthor.textContent = book.author
+		tdPages.textContent = book.pages
+		tdRead.textContent = book.read
+
+		trBookInfo.appendChild(thTitle)
+		trBookInfo.appendChild(tdAuthor)
+		trBookInfo.appendChild(tdPages)
+		trBookInfo.appendChild(tdRead)
+		trBookInfo.appendChild(tdActions)
+
+		tableBody.appendChild(trBookInfo)
+	}
+}
