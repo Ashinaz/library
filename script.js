@@ -66,4 +66,8 @@ submit.addEventListener("click", (e) => {
 	const read = document.querySelector("dialog > form > fieldset > div > input[name='read']:checked")
 	addBook(title.value, author.value, pages.value, read.value)
 	load()
+	title.value = ""
+	author.value = ""
+	pages.value = ""
+	read.checked = false
 })
