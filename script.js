@@ -65,6 +65,11 @@ function load(){
 		trBookInfo.appendChild(tdActions)
 
 		tableBody.appendChild(trBookInfo)
+
+		changeStatusBtn.addEventListener("click", () => {
+			book.changeStatus()
+		})
+
 	}
 }
 
