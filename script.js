@@ -50,6 +50,8 @@ function load(){
 		trBookInfo.appendChild(tdAuthor)
 		trBookInfo.appendChild(tdPages)
 		trBookInfo.appendChild(tdRead)
+		tdActions.appendChild(removeBtn)
+		tdActions.appendChild(changeStatusBtn)
 		trBookInfo.appendChild(tdActions)
 
 		tableBody.appendChild(trBookInfo)
