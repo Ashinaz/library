@@ -133,3 +133,7 @@ dialog > form > fieldset{
 	margin: 10px 0 10px 0;
 	border: 2px solid gray
 }
+
+dialog > form > fieldset > legend{
+	font-weight: 600;
+}
