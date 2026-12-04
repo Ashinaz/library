@@ -128,3 +128,8 @@ dialog > form > button{
 	padding: 5px 10px 5px 10px;
 	border: 2px solid white;
 }
+
+dialog > form > fieldset{
+	margin: 10px 0 10px 0;
+	border: 2px solid gray
+}
