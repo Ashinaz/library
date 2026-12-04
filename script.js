@@ -51,3 +51,7 @@ function load(){
 }
 
 load()
+
+newBook.addEventListener("click", () => {
+	dialog.showModal()
+})
