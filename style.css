@@ -69,3 +69,14 @@ th, td{
 	align-items: center;
 	justify-content: center;
 }
+
+.container > button{
+	margin: 20px;
+	padding: 5px 10px 5px 10px;
+	width: 120px;
+	border: 2px solid white;
+	background-color: var(--normal-color);
+	color: white;
+	font-weight: 600;
+	border-radius: 6px;
+}
