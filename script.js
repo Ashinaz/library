@@ -1,5 +1,7 @@
 const myLibrary = []
 const tableBody = document.querySelector("tbody")
+const newBook = document.querySelector(".addBook")
+const dialog = document.querySelector("dialog")
 
 function Book(title, author, pages, read, bookID){
 	if (!new.target){
