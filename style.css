@@ -89,3 +89,8 @@ dialog{
 	border-radius: 10px;
 	border: 2px solid gray;
 }
+
+dialog > form > div{
+	display: flex;
+	flex-direction: column;
+}
