@@ -118,3 +118,13 @@ dialog > form > div > input[type="text"]:valid, input[type="number"]:valid{
 dialog > form > div > input[type="text"]:user-invalid, input[type="number"]:user-invalid{
 	border: 2px solid var(--red);
 }
+
+dialog > form > button{
+	margin: 10px;
+	background-color: var(--normal-color);
+	border-radius: 7px;
+	color: white;
+	font-weight: 600;
+	padding: 5px 10px 5px 10px;
+	border: 2px solid white;
+}
