@@ -84,3 +84,8 @@ th, td{
 .container > table > tbody{
 	text-align: center;
 }
+
+dialog{
+	border-radius: 10px;
+	border: 2px solid gray;
+}
