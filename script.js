@@ -14,6 +14,16 @@ function Book(title, author, pages, read, bookID){
 	this.pages = pages
 	this.read = (read === true)
 	this.bookID = bookID
+
+	this.changeStatus = function(){
+		console.log(this.read)
+		if (this.read === true){
+			this.read = false
+		}else {this.read = true}
+		console.log(this.read)
+		load()
+	}
+
 }
 
 function addBook(title, author, pages, read){
